@@ -1,0 +1,9 @@
+# Résultats des exécutions (régénérés à chaque lancement)
+exports/
+# Tableau saisi à la main dans la console
+mes_donnees.csv
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
